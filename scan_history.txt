@@ -1,0 +1,37 @@
+Target: 127.0.0.1 | Open Ports: 2 | High Risk: 1 | Medium Risk: 1
+Target: 127.0.0.1 | Open Ports: 2 | High Risk: 1 | Medium Risk: 1
+Target: 127.0.0.1 | Open Ports: 2 | High Risk: 1 | Medium Risk: 1
+Target: 127.0.0.1 | Open Ports: 2 | High Risk: 1 | Medium Risk: 1
+Target: 127.0.0.1 | Open Ports: 2 | High Risk: 1 | Medium Risk: 1
+Target: 127.0.0.1 | Open Ports: 2 | High Risk: 1 | Medium Risk: 1
+[09-06-2026 00:12:58] Target: 127.0.0.1 | Open Ports: 3 | High Risk: 1 | Medium Risk: 1
+[09-06-2026 00:14:04] Target: 127.0.0.1 | Open Ports: 3 | High Risk: 1 | Medium Risk: 1
+[09-06-2026 00:14:13] Target: 127.0.0.1 | Open Ports: 3 | High Risk: 1 | Medium Risk: 1
+[09-06-2026 00:28:05] Target: 127.0.0.1 | Open Ports: 3 | High Risk: 1 | Medium Risk: 1
+[09-06-2026 00:28:44] Target: 127.0.0.1 | Open Ports: 3 | High Risk: 1 | Medium Risk: 1
+[09-06-2026 00:36:08] Target: 192.168.8.1 | Open Ports: 2 | High Risk: 0 | Medium Risk: 1
+[09-06-2026 00:41:59] Target: 127.0.0.1 | Open Ports: 3 | High Risk: 1 | Medium Risk: 1
+[09-06-2026 00:43:08] Target: 127.0.0.1 | Open Ports: 3 | High Risk: 1 | Medium Risk: 1
+[09-06-2026 00:45:54] Target: 127.0.0.1 | Open Ports: 3 | High Risk: 1 | Medium Risk: 1
+[09-06-2026 00:52:49] Target: 127.0.0.1 | Open Ports: 3 | High Risk: 1 | Medium Risk: 1
+[09-06-2026 01:00:49] Target: 127.0.0.1 | Open Ports: 3 | High Risk: 1 | Medium Risk: 1
+[09-06-2026 01:01:40] Target: 127.0.0.1 | Open Ports: 3 | High Risk: 1 | Medium Risk: 1
+[09-06-2026 01:01:48] Target: 127.0.0.1 | Open Ports: 3 | High Risk: 1 | Medium Risk: 1
+[09-06-2026 20:03:02] Target: 127.0.0.1 | Open Ports: 3 | High Risk: 1 | Medium Risk: 1
+[09-06-2026 20:04:33] Target: 192.168.8.1 | Open Ports: 2 | High Risk: 0 | Medium Risk: 1
+[09-06-2026 22:53:54] Target: 192.168.8.1 | Open Ports: 2 | High Risk: 0 | Medium Risk: 1
+[10-06-2026 00:37:39] Target: 127.0.0.1 | Open Ports: 3 | High Risk: 1 | Medium Risk: 1
+[10-06-2026 00:37:45] Target: 127.0.0.1 | Open Ports: 3 | High Risk: 1 | Medium Risk: 1
+[10-06-2026 00:43:41] Target: 127.0.0.1 | Open Ports: 3 | High Risk: 1 | Medium Risk: 1
+[10-06-2026 00:51:12] Target: 127.0.0.1 | Open Ports: 5 | High Risk: 1 | Medium Risk: 1
+[10-06-2026 00:52:00] Target: 127.0.0.1 | Open Ports: 5 | High Risk: 1 | Medium Risk: 1
+[10-06-2026 00:52:43] Target: 127.0.0.1 | Open Ports: 5 | High Risk: 1 | Medium Risk: 1
+[10-06-2026 00:53:11] Target: 127.0.0.1 | Open Ports: 5 | High Risk: 1 | Medium Risk: 1
+[10-06-2026 00:53:28] Target: 127.0.0.1 | Open Ports: 5 | High Risk: 1 | Medium Risk: 1
+[10-06-2026 00:53:45] Target: 127.0.0.1 | Open Ports: 5 | High Risk: 1 | Medium Risk: 1
+[10-06-2026 00:53:51] Target: 127.0.0.1 | Open Ports: 5 | High Risk: 1 | Medium Risk: 1
+[10-06-2026 00:54:07] Target: 127.0.0.1 | Open Ports: 5 | High Risk: 1 | Medium Risk: 1
+[10-06-2026 00:56:19] Target: 127.0.0.1 | Open Ports: 5 | High Risk: 1 | Medium Risk: 1
+[10-06-2026 00:56:31] Target: 127.0.0.1 | Open Ports: 5 | High Risk: 1 | Medium Risk: 1
+[10-06-2026 00:58:43] Target: 127.0.0.1 | Open Ports: 2 | High Risk: 1 | Medium Risk: 0
+[10-06-2026 01:05:54] Target: 127.0.0.1 | Open Ports: 2 | High Risk: 1 | Medium Risk: 0

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Scan History</title>
+
+<style>
+
+body{
+    background:#0f172a;
+    color:white;
+    font-family:Arial;
+    margin:30px;
+}
+
+h1{
+    color:#38bdf8;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#2563eb;
+    padding:12px;
+}
+
+td{
+    padding:12px;
+    text-align:center;
+    border-bottom:1px solid #334155;
+}
+
+a{
+    color:#38bdf8;
+    text-decoration:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>📜 Scan History</h1>
+
+<table>
+
+<tr>
+
+<th>ID</th>
+<th>Target IP</th>
+<th>Open Ports</th>
+<th>High Risk</th>
+<th>Medium Risk</th>
+<th>Low Risk</th>
+<th>Scan Time</th>
+
+</tr>
+
+{% for scan in scans %}
+
+<tr>
+
+<td>{{ scan[0] }}</td>
+<td>{{ scan[1] }}</td>
+<td>{{ scan[2] }}</td>
+<td>{{ scan[3] }}</td>
+<td>{{ scan[4] }}</td>
+<td>{{ scan[5] }}</td>
+<td>{{ scan[6] }}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/">⬅ Back To Scanner</a>
+
+</body>
+</html>

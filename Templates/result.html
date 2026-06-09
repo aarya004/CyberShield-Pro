@@ -1,0 +1,224 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CyberShield Pro Dashboard</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+
+        body{
+            background:#0f172a;
+            color:white;
+            font-family:Arial,sans-serif;
+            margin:30px;
+        }
+
+        h1{
+            color:#38bdf8;
+        }
+
+        .card{
+            display:inline-block;
+            width:180px;
+            padding:20px;
+            margin:10px;
+            border-radius:10px;
+            text-align:center;
+            font-size:18px;
+            font-weight:bold;
+            color:white;
+        }
+
+        .blue{
+            background:#2563eb;
+        }
+
+        .red{
+            background:#dc2626;
+        }
+
+        .orange{
+            background:#ea580c;
+        }
+
+        .green{
+            background:#16a34a;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:20px;
+            background:#1e293b;
+        }
+
+        th{
+            background:#2563eb;
+            padding:12px;
+        }
+
+        td{
+            padding:12px;
+            text-align:center;
+            border-bottom:1px solid #334155;
+        }
+
+        .high{
+            color:#ef4444;
+            font-weight:bold;
+        }
+
+        .medium{
+            color:#f97316;
+            font-weight:bold;
+        }
+
+        .low{
+            color:#22c55e;
+            font-weight:bold;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:20px;
+            margin-right:10px;
+            padding:12px 20px;
+            background:#2563eb;
+            color:white;
+            text-decoration:none;
+            border-radius:8px;
+        }
+
+        .btn:hover{
+            background:#1d4ed8;
+        }
+
+        #chart-container{
+            width:400px;
+            margin-top:20px;
+            margin-bottom:30px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>🛡 CyberShield Pro Dashboard</h1>
+
+    <h2>Target IP: {{ target }}</h2>
+
+    <p>
+        <strong>Scan Time:</strong>
+        {{ scan_time }}
+    </p>
+
+    <div class="card blue">
+        Open Ports
+        <br><br>
+        {{ total_ports }}
+    </div>
+
+    <div class="card red">
+        High Risk
+        <br><br>
+        {{ high_risk }}
+    </div>
+
+    <div class="card orange">
+        Medium Risk
+        <br><br>
+        {{ medium_risk }}
+    </div>
+
+    <div class="card green">
+        Low Risk
+        <br><br>
+        {{ low_risk }}
+    </div>
+
+    <h2>Risk Distribution</h2>
+
+    <div id="chart-container">
+        <canvas id="riskChart"></canvas>
+    </div>
+
+    <script>
+
+        const ctx =
+        document.getElementById('riskChart');
+
+        new Chart(ctx, {
+            type: 'pie',
+            data: {
+                labels: [
+                    'High Risk',
+                    'Medium Risk',
+                    'Low Risk'
+                ],
+                datasets: [{
+                    data: [
+                        {{ high_risk }},
+                        {{ medium_risk }},
+                        {{ low_risk }}
+                    ],
+                    backgroundColor: [
+                        '#ef4444',
+                        '#f97316',
+                        '#22c55e'
+                    ]
+                }]
+            }
+        });
+
+    </script>
+
+    <h2>Open Services Found</h2>
+
+    <table>
+
+        <tr>
+            <th>Port</th>
+            <th>Service</th>
+            <th>Risk</th>
+            <th>Recommendation</th>
+        </tr>
+
+        {% for item in open_ports %}
+
+        <tr>
+
+            <td>{{ item.port }}</td>
+
+            <td>{{ item.service }}</td>
+
+            <td class="{{ item.risk.lower() }}">
+                {{ item.risk }}
+            </td>
+
+            <td>
+                {{ item.recommendation }}
+            </td>
+
+        </tr>
+
+        {% endfor %}
+
+    </table>
+
+    <br>
+
+    <a href="/history" class="btn">
+        📜 Scan History
+    </a>
+
+    <a href="/" class="btn">
+        🔍 New Scan
+    </a>
+
+</body>
+</html>
+```
